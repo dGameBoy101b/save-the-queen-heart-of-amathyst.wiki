@@ -6,6 +6,7 @@ Heart of Amathyst 0.12
 ![Screenshot_20241007-005220](https://github.com/user-attachments/assets/541581ee-6796-4d3d-ac83-8f1cd7b639a8)
 
 ## Page 2
+![Screenshot_20241007-005235](https://github.com/user-attachments/assets/52608e77-3815-4192-9e10-8be6034dc87f)
 
 ## Page 3
 
@@ -23,6 +24,23 @@ You are given 21 pieces. Those will be your troops for the battle. 10 soldiers, 
 Each piece can move a specific amount of squares on the board and each of them has its own attacks, range and abilities.
 
 Also, each piece gain a proficiency point by each turn they remain outside the castle. If they accumulate 20 proficiency points, they can turn into a higher class.
+
 ## Page 2
+- Soldiers turn into generals
+- Archers turn into snipers
+- Mages turn into grandmasters
+- Horse riders turn into royal knights
+- And healers evolve into doctors
+
+The board also has different types of terrains and each one effects movement and visibility of your units.
+
+Desert       Forest
+Mountains    Swamp
+
+---
+
+In battle, each player throws a dice and whoever gets the higher number does a specific amount of damage to the other player's unit. That amount depends on which unit attacks which, since some units are stronger against others (also if the queen has already been saved, all your troops will do +2 damage). Either way, once a unit life reaches 0 (live points depend on the unit), it is removed from play and the killer gains 2 proficiency points.
+
+In the end, whoever saves their queen and destroys the other kingdom castle wins.
 
 ## Page 3
