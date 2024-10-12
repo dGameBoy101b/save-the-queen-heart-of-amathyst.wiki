@@ -1,2 +1,3 @@
-# "Heart of Amathyst" Visual Novel
+# Visual Novel
+## "Heart of Amathyst"
 - [[Almanac]]
