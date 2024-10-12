@@ -1,0 +1,5 @@
+- References
+  - Visual Novel
+    - Heart of Amathyst
+      - [[Almanac]]
+- Fomal Rules
