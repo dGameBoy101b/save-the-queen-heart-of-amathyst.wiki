@@ -4,7 +4,7 @@
   - **Source**: where the reference came from and ideally a link to it
   - **Screenshot**: a screenshot of the reference itself preferably capturing the context as well
   - **Transcript**: an extract of the important information written in the screenshot
-3. Links to each reference page should be included in the "References" page.
+3. Links to each reference page should be included in the sidebar under the "References" section.
 
 ## Referencing a Visual Novel
 1. Include the following in the source section:
