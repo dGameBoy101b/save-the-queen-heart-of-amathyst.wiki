@@ -1,5 +1,6 @@
 <details>
 <summary>References</summary>
+  [[Rules of Referencing]]
   <details>
   <summary>Visual Novels</summary>
     <details>
