@@ -1,9 +1,10 @@
-# Rules of Referencing
-1. Each reference should have its own subpage under this one.
+# General Rules
+1. Each reference should have its own page.
 2. Each reference page should contain the following headings:
   - **Source**: where the reference came from and ideally a link to it
   - **Screenshot**: a screenshot of the reference itself preferably capturing the context as well
   - **Transcript**: an extract of the important information written in the screenshot
+3. Links to each reference page should be included in the "References" page.
 
 ## Referencing a Visual Novel
 1. Include the following in the source section:
