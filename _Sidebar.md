@@ -1,11 +1,15 @@
-[[Rules of Referencing]]
-<details>
-<summary>References</summary>
-  <details>
-  <summary>Heart of Amathyst</summary>
-    [[Almanac]]
+- [[Rules of Referencing]]
+- <details>
+  <summary>References</summary>
+
+  - <details>
+
+    <summary>Heart of Amathyst</summary>
+
+      - [[Almanac]]
+
+    </details>
   </details>
-</details>
-<details>
-<summary>Formal Rules</summary>
-</details>
+- <details>
+  <summary>Formal Rules</summary>
+  </details>
