@@ -9,6 +9,8 @@ Heart of Amathyst 0.12
 ![Screenshot_20241007-005235](https://github.com/user-attachments/assets/52608e77-3815-4192-9e10-8be6034dc87f)
 
 ## Page 3
+![Screenshot_20241007-005251](https://github.com/user-attachments/assets/9480841e-5de5-4f13-96ae-b5bf082f81d7)
+
 
 # Transcripts
 ## Page 1
