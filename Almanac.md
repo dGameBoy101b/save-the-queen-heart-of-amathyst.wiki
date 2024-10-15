@@ -1,19 +1,15 @@
 # Source
+
 Heart of Amathyst 0.12
 
-# Screenshots
-## Page 1
+# Page 1
+
+## Screenshot
+
 ![Screenshot_20241007-005220](https://github.com/user-attachments/assets/541581ee-6796-4d3d-ac83-8f1cd7b639a8)
 
-## Page 2
-![Screenshot_20241007-005235](https://github.com/user-attachments/assets/52608e77-3815-4192-9e10-8be6034dc87f)
+## Transcript
 
-## Page 3
-![Screenshot_20241007-005251](https://github.com/user-attachments/assets/9480841e-5de5-4f13-96ae-b5bf082f81d7)
-
-
-# Transcripts
-## Page 1
 - **Save the queen**
 
 Save the queen is a board game created by Magnolia, seventh grandmaster of the royal library.
@@ -27,7 +23,14 @@ Each piece can move a specific amount of squares on the board and each of them h
 
 Also, each piece gain a proficiency point by each turn they remain outside the castle. If they accumulate 20 proficiency points, they can turn into a higher class.
 
-## Page 2
+# Page 2
+
+## Screenshot
+
+![Screenshot_20241007-005235](https://github.com/user-attachments/assets/52608e77-3815-4192-9e10-8be6034dc87f)
+
+## Transcript
+
 - Soldiers turn into generals
 - Archers turn into snipers
 - Mages turn into grandmasters
@@ -45,7 +48,14 @@ In battle, each player throws a dice and whoever gets the higher number does a s
 
 In the end, whoever saves their queen and destroys the other kingdom castle wins.
 
-## Page 3
+# Page 3
+
+## Screenshot
+
+![Screenshot_20241007-005251](https://github.com/user-attachments/assets/9480841e-5de5-4f13-96ae-b5bf082f81d7)
+
+## Transcript
+
 - **Damage Chart**
 
 - Soldiers will do +3 damage to all units.
