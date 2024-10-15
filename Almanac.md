@@ -46,3 +46,22 @@ In battle, each player throws a dice and whoever gets the higher number does a s
 In the end, whoever saves their queen and destroys the other kingdom castle wins.
 
 ## Page 3
+- **Damage Chart**
+
+- Soldiers will do +3 damage to all units.
+- Mages will do +3 damage to all units, except horse riders who will take +5 damage from them.
+- Horse riders will do +3 damage to all units, except archers who will take +5 damage from them.
+- Archers will do +3 damage to all units, except mages who will take +5 damage from them.
+- Healers don't deal damage. They can heal +3 health to 1 unit per turn.
+
+---
+
+All of these damage stats increase by 2 when a unit gets promoted. They also get fully healed when it happens.
+
+- **Each unit's health**
+
+Soldiers have 15 health points and it turns into 23 health point when promoted.
+Mages have 9 health points and it turn into 15 health points when promoted.
+Horse riders have 10 health points and it turns into 17 health points when promoted.
+Archers have 10 health points and it turns into 15 health points when promoted.
+Healers have 5 health points and it turns into 8 health points when promoted.
