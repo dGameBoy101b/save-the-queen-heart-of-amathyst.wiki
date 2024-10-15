@@ -23,8 +23,10 @@ Both players start with 21 units in their castle of the following composition. (
 Units promote when they accumulate 20 proficiency points. ([[Almanac#page-1]])  
 When units promote, their health is restored to their new maximum. ([[Almanac#page-3]])  
 Each unit gains proficiency points through the following triggers:
+
 - +1 for every turn spent outside the castle ([[Almanac#page-1]])
-- +2 for each killed enemy unit ([[Almanac#page-2]])  
+- +2 for each killed enemy unit ([[Almanac#page-2]])
+
 The following table outlines what each unit promotes to. ([[Almanac#page-2]])
 
 | Initial Unit | Promoted Unit |
