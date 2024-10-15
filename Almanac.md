@@ -60,8 +60,8 @@ All of these damage stats increase by 2 when a unit gets promoted. They also get
 
 - **Each unit's health**
 
-Soldiers have 15 health points and it turns into 23 health point when promoted.
-Mages have 9 health points and it turn into 15 health points when promoted.
-Horse riders have 10 health points and it turns into 17 health points when promoted.
-Archers have 10 health points and it turns into 15 health points when promoted.
+Soldiers have 15 health points and it turns into 23 health point when promoted.  
+Mages have 9 health points and it turn into 15 health points when promoted.  
+Horse riders have 10 health points and it turns into 17 health points when promoted.  
+Archers have 10 health points and it turns into 15 health points when promoted.  
 Healers have 5 health points and it turns into 8 health points when promoted.
