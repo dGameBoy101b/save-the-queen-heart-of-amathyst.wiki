@@ -4,7 +4,7 @@
 
   - <details>
 
-    <summary>Heart of Amathyst</summary>
+    <summary>Heart of Amethyst</summary>
 
       - [[Almanac]]
 
