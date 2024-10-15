@@ -18,7 +18,7 @@ Both players start with 21 units in their castle of the following composition. [
 | 3 | Archers |
 | 2 | Healers |
 
-## Promotion
+# Promotion
 
 Units promote when they accumulate 20 proficiency points. [[[1]|Formal-Rules#1]]  
 When units promote, their health is restored to their new maximum. [[[3]|Formal-Rules#3]]  
