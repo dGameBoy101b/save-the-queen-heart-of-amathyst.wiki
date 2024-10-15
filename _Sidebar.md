@@ -10,6 +10,4 @@
 
     </details>
   </details>
-- <details>
-  <summary>Formal Rules</summary>
-  </details>
+- [[Formal Rules]]
