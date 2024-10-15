@@ -1,4 +1,4 @@
-The purpose of this repository to recreate the fictional boardgame "Save the Queen" from the visual novel "Heart of Amathyst" by Jaiden Black (https://jadenblack.itch.io/heart-of-amethyst).
+The purpose of this repository to recreate the fictional boardgame "Save the Queen" from the visual novel "Heart of Amethyst" by Jaiden Black (https://jadenblack.itch.io/heart-of-amethyst).
 
 This wiki will be used to document the following:
 - references to the boardgame as evidence
