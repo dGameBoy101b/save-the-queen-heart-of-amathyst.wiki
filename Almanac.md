@@ -36,7 +36,7 @@ Also, each piece gain a proficiency point by each turn they remain outside the c
 
 The board also has different types of terrains and each one effects movement and visibility of your units.
 
-Desert       Forest
+Desert       Forest  
 Mountains    Swamp
 
 ---
