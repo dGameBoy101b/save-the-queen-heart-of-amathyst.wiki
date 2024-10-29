@@ -73,4 +73,4 @@ When a unit is reduced to 0 health, it is permanently removed from play. ([[Code
 
 ## [1] 
 
-No tie breaker is explicitly mentioned, however page 2 of the almanac only mentions when one dice roll beats another, thus implying that nothing happens when the rolls are equal.
+No tie breaker is explicitly mentioned, however page 2 of the codex only mentions when one dice roll beats another, thus implying that nothing happens when the rolls are equal.
