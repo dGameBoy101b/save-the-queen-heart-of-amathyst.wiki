@@ -6,7 +6,7 @@
 
     <summary>Heart of Amethyst</summary>
 
-      - [[Almanac]]
+      - [[Codex]]
 
     </details>
   </details>
