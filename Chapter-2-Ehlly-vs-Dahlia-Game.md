@@ -62,19 +62,26 @@ I see, she's given up on the idea of taking back my queen. She'll likely try to 
 
 # Part 9
 ## Screenshot
+![screenshot0012](https://github.com/user-attachments/assets/b2b843af-ff90-4e0d-9aae-8e95547f3667)
+
+## Transcript
+Mmmm that's not a bad strategy. Unluckily for her, I still have some snipers and mages left.
+
+# Part 10
+## Screenshot
 ![screenshot0007](https://github.com/user-attachments/assets/4192419b-6dbf-460f-8f93-565b17528eee)
 
 ## Transcript
 Her walls won't be able to protect her from my ranged attacks. And she can't retaliate, because I've killed most of her ranged units.
 
-# Part 10
+# Part 11
 ## Screenshot
 ![screenshot0008](https://github.com/user-attachments/assets/9d3665df-e92b-4eb6-96ec-400db43c8d80)
 
 ## Transcript
 Now that my queen is back in the castle, my soldiers will get a strength boost. All there's left to do is to kill her king and shut her up for good.
 
-# Part 11
+# Part 12
 ## Screenshot
 ![screenshot0009](https://github.com/user-attachments/assets/e7ef9fc4-452d-446a-9505-ccb3a1b8db44)
 
