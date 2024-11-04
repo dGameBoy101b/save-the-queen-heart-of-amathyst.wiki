@@ -41,7 +41,7 @@ The following table outlines what each unit promotes to. ([[Codex#page-2]])
 
 When a battle ensues between opposing units, players roll a six sided dice each. ([[Codex#page-2]])  
 The player who rolls the highest, deals damage to the opposing unit ([[Codex#page-2]]) according to the damage table below. ([[Codex#page-3]])  
-If players roll the same number, no damage is dealt to either player's unit. ([[Formal-Rules#1]])
+If players roll the same number, no damage is dealt to either player's unit. ([[Formal-Rules#Dice-Roll-Ties]])
 
 ## Damage Table
 
@@ -71,6 +71,6 @@ When a unit is reduced to 0 health, it is permanently removed from play. ([[Code
 
 # Assumptions
 
-## [1] 
+## Dice Roll Ties 
 
 No tie breaker is explicitly mentioned, however page 2 of the codex only mentions when one dice roll beats another, thus implying that nothing happens when the rolls are equal.
