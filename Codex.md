@@ -1,6 +1,6 @@
 # Source
 
-Heart of Amathyst 0.12
+Heart of Amethyst 0.12
 
 # Page 1
 
