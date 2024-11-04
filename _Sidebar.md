@@ -7,6 +7,7 @@
     <summary>Heart of Amethyst</summary>
 
       - [[Codex]]
+      - [[Chapter-2-Ehlly-vs-Dahlia-Game]]
 
     </details>
   </details>
