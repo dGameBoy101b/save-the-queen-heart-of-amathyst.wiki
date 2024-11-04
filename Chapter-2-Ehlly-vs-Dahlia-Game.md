@@ -37,7 +37,7 @@ I move my knight a few squares closer to my castle. My dear queen will be safe s
 ![screenshot0010](https://github.com/user-attachments/assets/15fde35c-b7a3-4138-acac-a3814232f198)
 
 ## Transcript
-She then move her magician closer to my knight... Placing is at perfect range for my sniper to kill.
+She then moves her magician closer to my knight... Placing is at perfect range for my sniper to kill.
 
 # Part 6
 ## Screenshot
