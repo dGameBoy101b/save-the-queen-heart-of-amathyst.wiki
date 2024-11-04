@@ -34,33 +34,40 @@ I move my knight a few squares closer to my castle. My dear queen will be safe s
 
 # Part 5
 ## Screenshot
+![screenshot0010](https://github.com/user-attachments/assets/15fde35c-b7a3-4138-acac-a3814232f198)
+
+## Transcript
+She then move her magician closer to my knight... Placing is at perfect range for my sniper to kill.
+
+# Part 6
+## Screenshot
 ![screenshot0005](https://github.com/user-attachments/assets/60d5f93e-3c3e-4d1f-b5eb-3fc36004802d)
 
 ## Transcript
 The sniper does a ranged attack on the mage, killing it instantly, as mages have very poor defense.
 
-# Part 6
+# Part 7
 ## Screenshot
 ![screenshot0006](https://github.com/user-attachments/assets/df52e604-c67e-4448-8fa3-57394ba11487)
 
 ## Transcript
 I see, she's given up on the idea of taking back my queen. She'll likely try to win by weakening my own forces, as she barricades herself inside her fortress.
 
-# Part 7
+# Part 8
 ## Screenshot
 ![screenshot0007](https://github.com/user-attachments/assets/4192419b-6dbf-460f-8f93-565b17528eee)
 
 ## Transcript
 Her walls won't be able to protect her from my ranged attacks. And she can't retaliate, because I've killed most of her ranged units.
 
-# Part 8
+# Part 9
 ## Screenshot
 ![screenshot0008](https://github.com/user-attachments/assets/9d3665df-e92b-4eb6-96ec-400db43c8d80)
 
 ## Transcript
 Now that my queen is back in the castle, my soldiers will get a strength boost. All there's left to do is to kill her king and shut her up for good.
 
-# Part 9
+# Part 10
 ## Screenshot
 ![screenshot0009](https://github.com/user-attachments/assets/e7ef9fc4-452d-446a-9505-ccb3a1b8db44)
 
