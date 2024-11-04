@@ -48,26 +48,33 @@ The sniper does a ranged attack on the mage, killing it instantly, as mages have
 
 # Part 7
 ## Screenshot
+![screenshot0011](https://github.com/user-attachments/assets/097611e1-c00b-45d5-96bb-b74812daa902)
+
+## Transcript
+Anyway, we resume the game. It's her turn and she uses it to move the entirety of her forces into the castle.
+
+# Part 8
+## Screenshot
 ![screenshot0006](https://github.com/user-attachments/assets/df52e604-c67e-4448-8fa3-57394ba11487)
 
 ## Transcript
 I see, she's given up on the idea of taking back my queen. She'll likely try to win by weakening my own forces, as she barricades herself inside her fortress.
 
-# Part 8
+# Part 9
 ## Screenshot
 ![screenshot0007](https://github.com/user-attachments/assets/4192419b-6dbf-460f-8f93-565b17528eee)
 
 ## Transcript
 Her walls won't be able to protect her from my ranged attacks. And she can't retaliate, because I've killed most of her ranged units.
 
-# Part 9
+# Part 10
 ## Screenshot
 ![screenshot0008](https://github.com/user-attachments/assets/9d3665df-e92b-4eb6-96ec-400db43c8d80)
 
 ## Transcript
 Now that my queen is back in the castle, my soldiers will get a strength boost. All there's left to do is to kill her king and shut her up for good.
 
-# Part 10
+# Part 11
 ## Screenshot
 ![screenshot0009](https://github.com/user-attachments/assets/e7ef9fc4-452d-446a-9505-ccb3a1b8db44)
 
