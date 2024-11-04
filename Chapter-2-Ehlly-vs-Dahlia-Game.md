@@ -51,7 +51,7 @@ I see, she's given up on the idea of taking back my queen. She'll likely try to 
 ![screenshot0007](https://github.com/user-attachments/assets/4192419b-6dbf-460f-8f93-565b17528eee)
 
 ## Transcript
-Her walls won't be able to protect her from my ranged attacks. And she can' retaliate, because I've killed most of her ranged units.
+Her walls won't be able to protect her from my ranged attacks. And she can't retaliate, because I've killed most of her ranged units.
 
 # Part 8
 ## Screenshot
