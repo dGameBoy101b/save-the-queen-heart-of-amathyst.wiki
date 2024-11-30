@@ -24,7 +24,6 @@
     - [[Sniper]]
     - [[Healer]]
     - [[Doctor]]
-
   </details>
 - <details>
   <summary>Terrain Types</summary>
@@ -33,5 +32,4 @@
     - [[Mountains]]
     - [[Forest]]
     - [[Swamp]]
-
   </details>
