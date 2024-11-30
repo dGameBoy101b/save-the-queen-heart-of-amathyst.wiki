@@ -29,61 +29,136 @@ On your turn each of your units may:
 
 # Promotion
 
-Units promote when they accumulate 20 proficiency points. ([[Codex#page-1]])  
+If able, units promote when they accumulate 20 proficiency points. ([[Codex#page-1]])  
 When units promote, their health is restored to their new maximum. ([[Codex#page-3]])  
 Each unit gains proficiency points through the following triggers:
 
 - +1 for every turn spent outside the castle ([[Codex#page-1]])
 - +2 for each killed enemy unit ([[Codex#page-2]])
 
-The following table outlines what each unit promotes to. ([[Codex#page-2]])
-
-| Initial Unit | Promoted Unit |
-| --- | --- |
-| Soldier | General |
-| Mage | Grandmaster |
-| Horse Rider | Royal Knight |
-| Archer | Sniper |
-| Healer | Doctor |
-
 # Movement
 
-When a unit moves, it may move a number of squares ([[Chapter-2-Ehlly-vs-Dahlia-Game#part-4]]) up to it's speed. ([[Formal-Rules#movement-speed]])
-Each step must be to an orthogonally adjacent unoccupied square. ([[Formal-Rules#movement-restrictions]])
-Some terrain types cost an extra square of movement to step into. ([[Codex#page-2]])
+When a unit moves, it may move a number of squares ([[Chapter-2-Ehlly-vs-Dahlia-Game#part-4]]) up to it's speed. ([[Formal-Rules#movement-speed]])  
+Each step must be to an orthogonally adjacent unoccupied square. ([[Formal-Rules#movement-restrictions]])  
+Some terrain types cost an extra square of movement to step into. ([[Codex#page-2]])  
 Other terrain types cannot be stepped into at all. ([[Formal-Rules#castle-walls]])
 
 # Attacks
 
 When a unit attacks an opposing unit, players roll a six sided dice each. ([[Codex#page-2]])  
-The player who rolls the highest, deals damage to the opposing unit ([[Codex#page-2]]) according to the damage table below. ([[Codex#page-3]])  
+The player who rolls the highest, deals damage to the opposing unit. ([[Codex#page-2]])  
 If players roll the same number, no damage is dealt to either player's unit. ([[Formal-Rules#Dice-Roll-Ties]])
 
-## Damage Table
-
-| Dealer \ Receiver | Soldier | Mage | Horse Rider | Archer | Healer |
-| --- | --- | --- | --- | --- | --- |
-| Soldier | +3 | +3 | +3 | +3 | +3 |
-| Mage | +3 | +3 | ***+5*** | +3 | +3 |
-| Horse Rider | +3 | +3 | +3 | ***+5*** | +3 |
-| Archer | +3 | ***+5*** | +3 | +3 | +3 |
-| Healer | *-3* | *-3* | *-3* | *-3* | *-3* | 
-
 - +2 to all damage dealt or healed if ally queen has been rescued ([[Codex#page-2]])
-- +2 to all damage dealt or healed if dealer has been promoted ([[Codex#page-3]])
 
 ## Health
 
-The following table outlines the maximum health that each unit has. ([[Codex#page-3]])  
+Every unit has maximum health detailed in its stat block.
+Attacks from enemy units will reduce this health.
+Heals from ally units with restore this health.
 When a unit is reduced to 0 health, it is permanently removed from play. ([[Codex#page-2]])
 
-| Unit | Initial | Promoted
-| --- | --- | --- |
-| Solider | 15 | 23 |
-| Mage | 9 | 15 |
-| Horse Rider | 10 | 17 |
-| Archer | 10 | 15 |
-| Healer | 5 | 8 |
+# Units
+## Soldier
+
+Health: 15 ([[Codex#page-3]])  
+Speed: ?  
+Promotes to [General](#general) ([[Codex#page-2]])
+
+**Melee Attack**  
+Range: 1?  
+Damage: 3 ([[Codex#page-3]])
+
+## General
+
+Health: 23 ([[Codex#page-3]])  
+Speed: ?
+
+**Melee Attack**  
+Range: 1?  
+Damage: 5 ([[Codex#page-3]])
+
+## Mage
+
+Health: 9 ([[Codex#page-3]])  
+Speed: ?  
+Promotes to [Grandmaster](#grandmaster) ([[Codex#page-2]])
+
+**Ranged Attack**  
+Range: ?  
+Damage: 3 ([[Codex#page-3]])  
++2 Damage to [Horse Rider](#horse-rider) and [Royal Knight](#royal-knight) ([[Codex#page-3]])
+
+## Grandmaster
+
+Health: 15 ([[Codex#page-3]])  
+Speed: ?
+
+**Ranged Attack**  
+Range: ?  
+Damage: 5 ([[Codex#page-3]])  
++2 Damage to [Horse Rider](#horse-rider) and [Royal Knight](#royal-knight) ([[Codex#page-3]])
+
+## Horse Rider
+
+Health: 10 ([[Codex#page-3]])  
+Speed: ?  
+Promotes to [Royal Knight](#royal-knight) ([[Codex#page-2]])
+
+**Melee Attack**  
+Range: 1?  
+Damage: 3 ([[Codex#page-3]])  
++2 Damage to [Archer](#archer) and [Sniper](#sniper) ([[Codex#page-3]])
+
+## Royal Knight
+
+Health: 17 ([[Codex#page-3]])  
+Speed: ?
+
+**Melee Attack**  
+Range: 1?  
+Damage: 5 ([[Codex#page-3]])  
++2 Damage to [Archer](#archer) and [Sniper](#sniper) ([[Codex#page-3]])
+
+## Archer
+
+Health: 10 ([[Codex#page-3]])  
+Speed: ?  
+Promotes to [Sniper](#sniper) ([[Codex#page-2]])
+
+**Ranged Attack**  
+Range: ?  
+Damage: 3 ([[Codex#page-3]])  
++2 Damage to [Mage](#mage) and [Grandmaster](#grandmaster) ([[Codex#page-3]])
+
+## Sniper
+
+Health: 15 ([[Codex#page-3]])  
+Speed: ?
+
+**Ranged Attack**  
+Range: ?  
+Damage: 5 ([[Codex#page-3]])  
++2 Damage to [Mage](#mage) and [Grandmaster](#grandmaster) ([[Codex#page-3]])
+
+## Healer
+
+Health: 5 ([[Codex#page-3]])  
+Speed: ?  
+Promotes to [Doctor](#doctor) ([[Codex#page-2]])
+
+**Ranged Heal**  
+Range: ?  
+Heal: 3 ([[Codex#page-3]])
+
+## Doctor
+
+Health: 8 ([[Codex#page-3]])  
+Speed: ?
+
+**Ranged Heal**  
+Range: ?  
+Heal: 5 ([[Codex#page-3]])
 
 # Assumptions
 
