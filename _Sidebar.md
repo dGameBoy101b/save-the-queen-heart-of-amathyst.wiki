@@ -26,3 +26,12 @@
     - [[Doctor]]
 
   </details>
+- <details>
+  <summary>Terrain Types</summary>
+
+    - [[Desert]]
+    - [[Mountains]]
+    - [[Forest]]
+    - [[Swamp]]
+
+  </details>
