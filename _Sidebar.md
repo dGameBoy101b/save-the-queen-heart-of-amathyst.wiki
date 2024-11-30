@@ -12,6 +12,7 @@
   </details>
 - [[Formal Rules]]
 - <details><summary>Units</summary>
+
     - [[Soldier]]
     - [[General]]
     - [[Mage]]
