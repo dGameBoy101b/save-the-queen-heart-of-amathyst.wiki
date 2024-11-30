@@ -23,8 +23,7 @@
     - [[Archer]]
     - [[Sniper]]
     - [[Healer]]
-    - [[Doctor]]
-  </details>
+    - [[Doctor]]</details>
 - <details>
   <summary>Terrain Types</summary>
 
