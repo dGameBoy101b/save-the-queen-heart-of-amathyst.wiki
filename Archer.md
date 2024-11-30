@@ -1,3 +1,6 @@
+![archer](https://github.com/user-attachments/assets/17123edc-3a8a-46e9-ada9-97c0bd934a1f)  
+([[Codex#page-1]])
+
 # Stats
 
 **Health**: 10 ([[Codex#page-3]])  
