@@ -12,11 +12,11 @@ Both players start with 21 units in their castle of the following composition. (
 
 | Quantity | Unit |
 | --- | --- |
-| 10 | Soldiers |
-| 3 | Mages |
-| 3 | Horse Riders |
-| 3 | Archers |
-| 2 | Healers |
+| 10 | [[Soldier]] |
+| 3 | [[Mage]] |
+| 3 | [[Horse Rider]] |
+| 3 | [[Archer]] |
+| 2 | [[Healer]] |
 
 ## Deciding First Turn
 
