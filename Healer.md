@@ -1,3 +1,6 @@
+![healer](https://github.com/user-attachments/assets/d97ce3bc-1c63-4780-996a-9df4d2847454)  
+([[Codex#page-1]])
+
 # Stats
 
 **Health**: 5 ([[Codex#page-3]])  
