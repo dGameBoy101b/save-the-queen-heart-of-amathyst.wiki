@@ -23,7 +23,7 @@ Both players start with 21 units in their castle of the following composition. (
 To decide who gets the first turn both players may each roll a six sided die and the player with the highest result goes first. Ties should be rerolled until a clear victor is decided. ([[Formal-Rules#first-turn-roll-off]])
 
 # On Your Turn
-On your turn each of your units may:
+On your turn each of your units may any or all of the following in any order:
 - take an action (usually an attack)
 - and/or move ([[Chapter-2-Ehlly-vs-Dahlia-Game#part-4]], [[Chapter-2-Ehlly-vs-Dahlia-Game#part-7]])
 
