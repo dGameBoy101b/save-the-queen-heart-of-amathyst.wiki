@@ -1,3 +1,6 @@
+![horse rider](https://github.com/user-attachments/assets/91bb2178-d862-4cf7-96fa-67d924f4265b)  
+([[Codex#page-1]])
+
 # Stats
 
 **Health**: 10 ([[Codex#page-3]])  
