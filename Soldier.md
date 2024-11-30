@@ -1,3 +1,6 @@
+![soldier](https://github.com/user-attachments/assets/ba6a264c-0b34-41aa-9f44-17e9d566ae95)  
+([[Codex#page-1]])
+
 # Stats
 
 **Health**: 15 ([[Codex#page-3]])  
