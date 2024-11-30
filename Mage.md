@@ -1,3 +1,7 @@
+![mage](https://github.com/user-attachments/assets/0bae4755-01ea-43a4-a49c-1f41d16dd1c4)  
+([[Codex#page-1]])
+
+
 # Stats
 
 Health: 9 ([[Codex#page-3]])  
