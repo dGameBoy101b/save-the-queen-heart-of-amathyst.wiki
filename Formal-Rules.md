@@ -53,9 +53,9 @@ If players roll the same number, no damage is dealt to either player's unit. ([[
 
 # Health
 
-Every unit has maximum health as detailed in its stat block.
-Attacks from enemy units will reduce this health.
-Heals from ally units with restore this health.
+Every unit has maximum health as detailed in its stat block.  
+Attacks from enemy units will reduce this health.  
+Heals from ally units with restore this health.  
 When a unit is reduced to 0 health, it is permanently removed from play. ([[Codex#page-2]])
 
 # Units
