@@ -51,9 +51,9 @@ If players roll the same number, no damage is dealt to either player's unit. ([[
 
 - +2 to all damage dealt or healed if ally queen has been rescued ([[Codex#page-2]])
 
-## Health
+# Health
 
-Every unit has maximum health detailed in its stat block.
+Every unit has maximum health as detailed in its stat block.
 Attacks from enemy units will reduce this health.
 Heals from ally units with restore this health.
 When a unit is reduced to 0 health, it is permanently removed from play. ([[Codex#page-2]])
