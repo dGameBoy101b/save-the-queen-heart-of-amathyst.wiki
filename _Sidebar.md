@@ -11,8 +11,7 @@
     </details>
   </details>
 - [[Formal Rules]]
-- <details>
-  <summary>Units</summary>
+- <details><summary>Units</summary>
 
     - [[Soldier]]
     - [[General]]
@@ -23,9 +22,9 @@
     - [[Archer]]
     - [[Sniper]]
     - [[Healer]]
-    - [[Doctor]]</details>
-- <details>
-  <summary>Terrain Types</summary>
+    - [[Doctor]]
+  </details>
+- <details><summary>Terrain Types</summary>
 
     - [[Desert]]
     - [[Mountains]]
