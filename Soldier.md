@@ -7,7 +7,7 @@
 
 ## Promotion
 
-When this unit accumulates 20 proficiency point it promotes to a [[General]] ([[Codex#page-2]])
+When this unit accumulates 20 proficiency points it promotes to a [[General]] ([[Codex#page-2]])
 
 # Actions
 
