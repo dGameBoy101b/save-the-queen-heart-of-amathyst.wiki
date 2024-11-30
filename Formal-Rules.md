@@ -59,106 +59,17 @@ Heals from ally units with restore this health.
 When a unit is reduced to 0 health, it is permanently removed from play. ([[Codex#page-2]])
 
 # Units
-## Soldier
 
-Health: 15 ([[Codex#page-3]])  
-Speed: ?  
-Promotes to [General](#general) ([[Codex#page-2]])
-
-**Melee Attack**  
-Range: 1?  
-Damage: 3 ([[Codex#page-3]])
-
-## General
-
-Health: 23 ([[Codex#page-3]])  
-Speed: ?
-
-**Melee Attack**  
-Range: 1?  
-Damage: 5 ([[Codex#page-3]])
-
-## Mage
-
-Health: 9 ([[Codex#page-3]])  
-Speed: ?  
-Promotes to [Grandmaster](#grandmaster) ([[Codex#page-2]])
-
-**Ranged Attack**  
-Range: ?  
-Damage: 3 ([[Codex#page-3]])  
-+2 Damage to [Horse Rider](#horse-rider) and [Royal Knight](#royal-knight) ([[Codex#page-3]])
-
-## Grandmaster
-
-Health: 15 ([[Codex#page-3]])  
-Speed: ?
-
-**Ranged Attack**  
-Range: ?  
-Damage: 5 ([[Codex#page-3]])  
-+2 Damage to [Horse Rider](#horse-rider) and [Royal Knight](#royal-knight) ([[Codex#page-3]])
-
-## Horse Rider
-
-Health: 10 ([[Codex#page-3]])  
-Speed: ?  
-Promotes to [Royal Knight](#royal-knight) ([[Codex#page-2]])
-
-**Melee Attack**  
-Range: 1?  
-Damage: 3 ([[Codex#page-3]])  
-+2 Damage to [Archer](#archer) and [Sniper](#sniper) ([[Codex#page-3]])
-
-## Royal Knight
-
-Health: 17 ([[Codex#page-3]])  
-Speed: ?
-
-**Melee Attack**  
-Range: 1?  
-Damage: 5 ([[Codex#page-3]])  
-+2 Damage to [Archer](#archer) and [Sniper](#sniper) ([[Codex#page-3]])
-
-## Archer
-
-Health: 10 ([[Codex#page-3]])  
-Speed: ?  
-Promotes to [Sniper](#sniper) ([[Codex#page-2]])
-
-**Ranged Attack**  
-Range: ?  
-Damage: 3 ([[Codex#page-3]])  
-+2 Damage to [Mage](#mage) and [Grandmaster](#grandmaster) ([[Codex#page-3]])
-
-## Sniper
-
-Health: 15 ([[Codex#page-3]])  
-Speed: ?
-
-**Ranged Attack**  
-Range: ?  
-Damage: 5 ([[Codex#page-3]])  
-+2 Damage to [Mage](#mage) and [Grandmaster](#grandmaster) ([[Codex#page-3]])
-
-## Healer
-
-Health: 5 ([[Codex#page-3]])  
-Speed: ?  
-Promotes to [Doctor](#doctor) ([[Codex#page-2]])
-
-**Ranged Heal**  
-Range: ?  
-Heal: 3 ([[Codex#page-3]])
-
-## Doctor
-
-Health: 8 ([[Codex#page-3]])  
-Speed: ?
-
-**Ranged Heal**  
-Range: ?  
-Heal: 5 ([[Codex#page-3]])
+- [[Soldier]]
+- [[General]]
+- [[Mage]]
+- [[Grandmaster]]
+- [[Horse Rider]]
+- [[Royal Knight]]
+- [[Archer]]
+- [[Sniper]]
+- [[Healer]]
+- [[Doctor]]
 
 # Assumptions
 
